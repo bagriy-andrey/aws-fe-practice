@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Простое SPA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo-block">
+      <img src="logo.svg" alt="Логотип" class="logo" />
+      <span class="logo-text">My Simple SPA</span>
+    </div>
+    <nav class="nav">
+      <button class="nav-btn" data-route="home">Главная</button>
+      <button class="nav-btn" data-route="about">О проекте</button>
+      <button class="nav-btn" data-route="counter">Счётчик</button>
+    </nav>
+  </header>
+
+  <main id="app" class="app">
+    <!-- Сюда JS будет рендерить контент -->
+  </main>
+
+  <footer class="footer">
+    Сделано для примера SPA на чистом JS
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
